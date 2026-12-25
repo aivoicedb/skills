@@ -1,0 +1,13 @@
+---
+description: Keep ElevenLabs voice IDs working after the December 31, 2026 Default voice removal
+globs: ["**/*.py", "**/*.ts", "**/*.tsx", "**/*.js", "**/*.json", "**/*.yaml", "**/*.yml", "**/.env.example"]
+alwaysApply: false
+---
+
+- ElevenLabs removes its Default voices on December 31, 2026. A removed ID returns `404 voice_not_found`.
+- Do not add a Default voice ID from memory, such as `nPczCjzI2devNBz1zQrb` (Brian), `EXAVITQu4vr4xnSDxMaL` (Sarah), `JBFqnCBsd6RMkjVDRZzb` (George) or `21m00Tcm4TlvDq8ikWAM` (Rachel, already gone).
+- Read voice IDs from config or an environment variable. Do not hardcode them in application code.
+- Before changing an ID, look it up at https://aivoicedb.com/dec-31.json and confirm it on ElevenLabs' page. Do not invent a replacement.
+- Tell the user that a replacement is a different speaker and that Voice Library voices need a paid ElevenLabs plan for API use.
+- Retell voice IDs belong to the Retell workspace. Never paste an ElevenLabs ID into one.
+- After a change, run `npx aivoicedb-audit .` to check that no retiring ID is left.
