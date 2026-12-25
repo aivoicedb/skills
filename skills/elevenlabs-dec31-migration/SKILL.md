@@ -48,7 +48,7 @@ ElevenLabs removes its Default voices on December 31, 2026. A hardcoded ID then 
 
 All 19 are at https://aivoicedb.com/dec-31.json. Check them against [ElevenLabs' own page](https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices).
 
-Adam (`pNInz6obpgDQGcFmaJgB`) and Bella (`hpp4J3VqNfWAUOO0d1Us`) are Default voices with no listed replacement. Rachel, Antoni, Josh and other older voices are already gone.
+Adam (`pNInz6obpgDQGcFmaJgB`) and Bella (`hpp4J3VqNfWAUOO0d1Us`) are Default voices with no listed replacement. Rachel, Antoni, Josh and other older voices were removed earlier. Their IDs do not fail. They return a different voice, so treat any match as a voice the user has not chosen.
 
 ## Example
 
