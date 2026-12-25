@@ -1,11 +1,11 @@
 ---
 name: elevenlabs-dec31-migration
-description: Find and replace ElevenLabs Default voice IDs that stop working on December 31, 2026. Use when a repo, n8n export, Vapi or Retell config hardcodes an ElevenLabs voice ID, or when a call fails with 404 voice_not_found.
+description: Find and replace ElevenLabs Default voice IDs that expire on December 31, 2026. Use when a repo, n8n export, Vapi or Retell config hardcodes an ElevenLabs voice ID, or when a call fails with 404 voice_not_found.
 ---
 
 # ElevenLabs December 31 voice migration
 
-ElevenLabs removes its Default voices on December 31, 2026. A hardcoded ID then returns `404 voice_not_found`. ElevenLabs lists a replacement for 19 of them.
+ElevenLabs Default voices expire on December 31, 2026. After that, a hardcoded ID may fail with `404 voice_not_found` or play a different voice. ElevenLabs lists a replacement for 19 of them.
 
 ## Steps
 
