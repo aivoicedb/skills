@@ -23,7 +23,7 @@ npx skills add aivoicedb/skills --skill elevenlabs-dec31-migration
 
 ## Good to know
 
-The migration skill recommends only the replacements ElevenLabs lists. They are different speakers, so listen before you switch. API use needs a paid ElevenLabs plan.
+The migration skill recommends only the replacements ElevenLabs lists, except for Callum, whose listed ID is broken. They are different speakers, so listen before you switch. API use needs a paid ElevenLabs plan.
 
 The full table is at https://aivoicedb.com/dec-31.
 

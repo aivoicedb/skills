@@ -15,7 +15,7 @@ ElevenLabs Default voices expire on December 31, 2026. After that, a hardcoded I
    npx aivoicedb-audit@1.3.0 . --json
    ```
 
-2. **Sort the matches.** `severity: "dec31"` has an official replacement. `severity: "legacy"` does not, so ask the user which voice they want. Never swap a legacy ID on your own.
+2. **Sort the matches.** `severity: "dec31"` has a replacement. `severity: "legacy"` does not, so ask the user which voice they want. Never swap a legacy ID on your own.
 
 3. **Check who owns each field.** Read the code around every match.
    - A plain ElevenLabs `voice_id`, or a Vapi `voiceId` with provider `11labs`, takes the new ID.
@@ -33,18 +33,21 @@ ElevenLabs Default voices expire on December 31, 2026. After that, a hardcoded I
    git diff
    ```
 
+   Do not run `--fix` on Callum. Version 1.3.0 writes `fs2OqxduwXgp9foh2xjK`, the ID in ElevenLabs' own table, and that ID returns `voice_not_found`. Edit Callum by hand to `5OSluWlAJntR1KG2pWaB`, the Voice Library voice with the same name. It has a different publisher, so ask the user to listen first.
+
    `--expect-id` stops if the file holds anything other than that one ID. If a file has several, edit them by hand.
 
 6. **Verify.** Scan again, run the project's tests, then ask the user to play one line through the real integration. A clean scan proves the old IDs are gone. It does not prove the new voice is available to their account.
 
 ## Common IDs
 
-| Old voice | Old ID | Official replacement | New ID |
+| Old voice | Old ID | Replacement | New ID |
 | --- | --- | --- | --- |
 | Brian | `nPczCjzI2devNBz1zQrb` | Sawyer | `8dEUmyPMdDdK91vboYih` |
 | Sarah | `EXAVITQu4vr4xnSDxMaL` | Talia | `OZ0L6eISlOejga3XjDFt` |
 | George | `JBFqnCBsd6RMkjVDRZzb` | Eldrin | `6WwXjDDEMyNmFG95zycZ` |
 | Liam | `TX3LPaxmHKxFdv7VOQHJ` | Lawrence | `ktkP7Nsj67dw2zcplQYt` |
+| Callum | `N2lVS1w4EtoT3dr4eOWO` | Callum - Husky Trickster (Voice Library, not the ID ElevenLabs lists) | `5OSluWlAJntR1KG2pWaB` |
 
 All 19 are at https://aivoicedb.com/dec-31.json. Check them against [ElevenLabs' own page](https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices).
 
@@ -58,4 +61,4 @@ Scan the exported JSON, report the node name and old voice, name the official re
 
 ## Disclosure
 
-AIVoiceDB is independent and not affiliated with ElevenLabs. It creates and promotes some catalog voices and may earn rewards when you use those voices. This skill recommends only the official replacements.
+AIVoiceDB is independent and not affiliated with ElevenLabs. It creates and promotes some catalog voices and may earn rewards when you use those voices. This skill recommends only the replacements ElevenLabs lists, plus the working Callum ID above.
