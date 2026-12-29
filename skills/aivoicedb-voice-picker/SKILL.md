@@ -37,7 +37,7 @@ Call `plan_voice_integration` or send the same JSON body to `POST https://aivoic
 {"platform":"vapi","voice_slug":"marcus"}
 ```
 
-The optional `fallback_index` for Vapi and Retell and `node_index` for n8n are zero-based. Present the official Dec 31 suggestion first and identify optional creator matches with the creator disclosure above. Leave unresolved and legacy IDs for manual review.
+The optional `fallback_index` for Vapi and Retell and `node_index` for n8n are zero-based. Present the official Dec 31 suggestion first, include any `credit_note`, and identify optional creator matches with the creator disclosure above. Leave unresolved and legacy IDs for manual review.
 
 - For Vapi, review the returned voice configuration and guarded RFC 6902 patch for an exact retiring Default ID against the local export.
 - For n8n, use the returned HTTP Request URL. With an exact retiring Default ID and a supplied `node_index`, review the returned patch against the local export.
