@@ -13,6 +13,7 @@ npx skills add aivoicedb/skills --skill elevenlabs-dec31-migration
 | --- | --- |
 | [elevenlabs-dec31-migration](skills/elevenlabs-dec31-migration/SKILL.md) | Find retiring Default voice IDs and replace them safely, one reviewed file at a time |
 | [aivoicedb-voice-picker](skills/aivoicedb-voice-picker/SKILL.md) | Choose a voice by use and measured speaking rate |
+| [elevenlabs-voice-setup](skills/elevenlabs-voice-setup/SKILL.md) | Add a voice that lasts, fix 404 and 402 errors, and estimate length and cost |
 
 ## Without skills
 

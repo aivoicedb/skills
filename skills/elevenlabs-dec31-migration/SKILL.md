@@ -12,7 +12,7 @@ ElevenLabs Default voices expire on December 31, 2026. After that, a hardcoded I
 1. **Scan.** This runs locally, changes nothing and needs no API key. Exit code 1 means it found matches.
 
    ```bash
-   npx aivoicedb-audit@1.3.0 . --json
+   npx aivoicedb-audit@1.4.0 . --json
    ```
 
 2. **Sort the matches.** `severity: "dec31"` has a replacement. `severity: "legacy"` does not, so ask the user which voice they want. Never swap a legacy ID on your own.
@@ -29,13 +29,15 @@ ElevenLabs Default voices expire on December 31, 2026. After that, a hardcoded I
 5. **Change one file at a time**, after the user agrees and the file is committed.
 
    ```bash
-   npx aivoicedb-audit@1.3.0 path/to/config.json --fix --expect-id nPczCjzI2devNBz1zQrb
+   npx aivoicedb-audit@1.4.0 path/to/config.json --fix --expect-id nPczCjzI2devNBz1zQrb
    git diff
    ```
 
-   Do not run `--fix` on Callum. Version 1.3.0 writes `fs2OqxduwXgp9foh2xjK`, the ID in ElevenLabs' own table, and that ID returns `voice_not_found`. Edit Callum by hand to `5OSluWlAJntR1KG2pWaB`, the Voice Library voice with the same name. It has a different publisher, so ask the user to listen first.
+   To see every change first, run `npx aivoicedb-audit@1.4.0 . --fix --dry-run`. It writes nothing.
 
-   `--expect-id` stops if the file holds anything other than that one ID. If a file has several, edit them by hand.
+   Callum is a special case. The ID in ElevenLabs' own table, `fs2OqxduwXgp9foh2xjK`, returns `voice_not_found`, so the tool writes `5OSluWlAJntR1KG2pWaB`, the Voice Library voice with the same name. It has a different publisher, so ask the user to listen first.
+
+   `--expect-id` stops unless the file has exactly one match and it is that ID. If a file has several matches, edit them by hand.
 
 6. **Verify.** Scan again, run the project's tests, then ask the user to play one line through the real integration. A clean scan proves the old IDs are gone. It does not prove the new voice is available to their account.
 
