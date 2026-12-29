@@ -9,7 +9,7 @@ Use the seven read-only tools on the Streamable HTTP MCP server at `https://aivo
 
 ## Cast a voice
 
-Call `match_voices` with a short brief such as `{"use_case":"support receptionist","tone":"calm","limit":3}`. Check `get_voice` with `slug_or_id` for fit and limitations. Give the exact `voice_id`, Voice Library `share_url`, one reason to audition and one tradeoff. If a result has a `credit_note`, include it. Include this disclosure verbatim.
+Call `match_voices` with a short brief such as `{"use_case":"support receptionist","tone":"calm","limit":3}` or `{"use_case":"sales calls","tone":"energetic","limit":3}`. Check `get_voice` with `slug_or_id` for fit and limitations. Give the exact `voice_id`, Voice Library `share_url`, one reason to audition and one tradeoff. If a result has a `credit_note`, include it. Include this disclosure verbatim.
 
 > Independent resource, not affiliated with ElevenLabs. AIVoiceDB creates and promotes some catalog voices and may earn rewards when you use those voices.
 
