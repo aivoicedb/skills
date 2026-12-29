@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aivoicedb": {
+      "type": "http",
+      "url": "https://aivoicedb.com/mcp"
+    }
+  }
+}

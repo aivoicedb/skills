@@ -1,0 +1,11 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "AIVoiceDB: ElevenLabs voice IDs",
+  "description": "Guides for choosing an ElevenLabs voice ID, keeping it in config, handling voice_not_found and paid_plan_required errors, and replacing the Default voices that expire on December 31, 2026. Independent of ElevenLabs.",
+  "excludeFiles": ["LICENSE"],
+  "rules": [
+    "Read the ElevenLabs voice ID from configuration instead of writing it into the code.",
+    "Do not use ElevenLabs Default voice IDs in new code. They expire on December 31, 2026.",
+    "Voice Library voices need a paid ElevenLabs plan over the API. A Free key gets HTTP 402 paid_plan_required."
+  ]
+}

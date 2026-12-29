@@ -22,6 +22,8 @@ npx skills add aivoicedb/skills --skill elevenlabs-dec31-migration
 - **Terminal:** run `npx aivoicedb-audit .` to scan a folder. It works offline once installed.
 - **MCP:** connect to `https://aivoicedb.com/mcp`. No key needed.
 
+This repo has a `.mcp.json` for that server, so Claude Code may ask to connect to it when you open a clone. It is read-only and optional.
+
 ## Good to know
 
 The migration skill recommends only the replacements ElevenLabs lists, except for Callum, whose listed ID is broken. They are different speakers, so listen before you switch. API use needs a paid ElevenLabs plan.
