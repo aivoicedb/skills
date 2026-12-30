@@ -12,7 +12,7 @@ ElevenLabs Default voices expire on December 31, 2026. After that, a hardcoded I
 1. **Scan.** This runs locally, changes nothing and needs no API key. Exit code 1 means it found matches.
 
    ```bash
-   npx aivoicedb-audit@1.4.0 . --json
+   npx aivoicedb-audit@1.5.0 . --json
    ```
 
 2. **Sort the matches.** `severity: "dec31"` has a replacement. `severity: "legacy"` does not, so ask the user which voice they want. Never swap a legacy ID on your own.
@@ -29,7 +29,7 @@ ElevenLabs Default voices expire on December 31, 2026. After that, a hardcoded I
 5. **Change one file at a time**, after the user agrees and the file is committed.
 
    ```bash
-   npx aivoicedb-audit@1.4.0 path/to/config.json --fix --expect-id nPczCjzI2devNBz1zQrb
+   npx aivoicedb-audit@1.5.0 path/to/config.json --fix --expect-id nPczCjzI2devNBz1zQrb
    git diff
    ```
 

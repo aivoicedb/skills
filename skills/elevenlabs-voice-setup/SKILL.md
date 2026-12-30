@@ -28,7 +28,7 @@ To choose by use or speaking rate, install the `aivoicedb-voice-picker` skill or
 | 402 | Read `detail.code` first. `insufficient_credits` means the account is out of credits. `paid_plan_required` is usually a Free key with a Voice Library voice | For `paid_plan_required`, change the plan or use a designed voice. Another library ID will not help. |
 | Works, but the voice sounds wrong | An older ID that now returns another voice | Check the known old IDs below |
 
-To check for a known old ID, run `npx aivoicedb-audit@1.4.0 .` or read the table at https://aivoicedb.com/voice-not-found.md. Never send a private or cloned voice ID to a website.
+To check for a known old ID, run `npx aivoicedb-audit@1.5.0 .` or read the table at https://aivoicedb.com/voice-not-found.md. Never send a private or cloned voice ID to a website.
 
 Vapi, Retell, n8n, LiveKit, Pipecat and ComfyUI reword these errors. See https://aivoicedb.com/platform-errors.md.
 
@@ -55,7 +55,7 @@ Retakes cost the same again, so test on a short passage first. Ask before you ru
 
 1. Keep the API key on the server, never in browser code.
 2. Tell the user which voice you set and that they should listen to it.
-3. Run `npx aivoicedb-audit@1.4.0 .` to check for old IDs. The scan needs no API key, runs offline once `npx` has the package, and exits with 1 if it finds any of the 30 IDs it tracks. The table at https://aivoicedb.com/voice-not-found.md has all 54.
+3. Run `npx aivoicedb-audit@1.5.0 .` to check for old IDs. The scan needs no API key, runs offline once `npx` has the package, and exits with 1 if it finds any of the IDs it tracks. The table at https://aivoicedb.com/voice-not-found.md has all 54.
 
 ## Disclosure
 

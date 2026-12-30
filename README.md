@@ -1,6 +1,6 @@
 # AIVoiceDB agent skills
 
-Skills and rules that help coding agents handle ElevenLabs voice IDs. The urgent one finds voice IDs that expire on **December 31, 2026**.
+Skills and rules that help coding agents pick ElevenLabs voices and replace retired voice IDs. Default voices expire on **December 31, 2026**. [Migration steps](https://aivoicedb.com/migrate).
 
 ## Install
 
