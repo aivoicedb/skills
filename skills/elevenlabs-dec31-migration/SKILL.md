@@ -33,11 +33,9 @@ ElevenLabs Default voices expire on December 31, 2026. After that, a hardcoded I
    git diff
    ```
 
-   To see every change first, run `npx aivoicedb-audit@1.4.0 . --fix --dry-run`. It writes nothing.
+   Version 1.4.0 also detects and repairs the broken Callum ID (`fs2OqxduwXgp9foh2xjK`) from ElevenLabs' own table, writing `5OSluWlAJntR1KG2pWaB` (the Voice Library voice with the same name). Because it has a different publisher, ask the user to listen first.
 
-   Callum is a special case. The ID in ElevenLabs' own table, `fs2OqxduwXgp9foh2xjK`, returns `voice_not_found`, so the tool writes `5OSluWlAJntR1KG2pWaB`, the Voice Library voice with the same name. It has a different publisher, so ask the user to listen first.
-
-   `--expect-id` stops unless the file has exactly one match and it is that ID. If a file has several matches, edit them by hand.
+   `--expect-id` stops if the file holds anything other than that one ID. If a file has several, edit them by hand.
 
 6. **Verify.** Scan again, run the project's tests, then ask the user to play one line through the real integration. A clean scan proves the old IDs are gone. It does not prove the new voice is available to their account.
 
